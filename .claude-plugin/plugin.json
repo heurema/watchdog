@@ -1,13 +1,13 @@
 {
-  "name": "watchdog",
-  "version": "0.3.0",
-  "description": "Manifest-to-feed generator for herald. Scans project dependencies and generates herald-compatible YAML sources for release monitoring. Thin wrapper around watchdog-cli.",
   "author": {
     "name": "heurema"
   },
+  "category": "devtools",
+  "description": "Manifest-to-feed generator for herald. Scans project dependencies and generates herald-compatible YAML sources for release monitoring. Thin wrapper around watchdog-cli.",
+  "name": "watchdog",
   "source": {
     "type": "git",
     "url": "https://github.com/heurema/watchdog"
   },
-  "category": "devtools"
+  "version": "0.3.1"
 }

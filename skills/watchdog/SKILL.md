@@ -1,6 +1,7 @@
 ---
+
 name: watchdog
-description: Use when the user wants to refresh dependency feeds, check what libraries/plugins their projects depend on, update herald sources from project manifests, or run watchdog CLI commands (generate, validate, import, doctor). Trigger phrases: "update feeds", "refresh sources", "what do my projects depend on", "scan dependencies", "watchdog".
+description: Manifest-to-feed generator for herald. Scans project dependencies and generates herald-compatible YAML sources for release monitoring. Thin wrapper around watchdog-cli.
 ---
 
 # watchdog — Manifest-to-Feed Generator
