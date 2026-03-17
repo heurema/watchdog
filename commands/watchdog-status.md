@@ -5,9 +5,13 @@ description: Show watchdog health and last generation stats
 
 Run watchdog doctor and show the current output file stats.
 
-Use the Bash tool:
+**Pre-check** — first verify the CLI is installed. Use the Bash tool:
 
 ```bash
+if ! command -v watchdog &>/dev/null; then
+  echo "ERROR: watchdog CLI not found. Run /watchdog-setup to install."
+  exit 1
+fi
 echo "=== Doctor ==="
 watchdog doctor 2>&1
 
