@@ -1,8 +1,20 @@
-# watchdog
+```
+                 __       __        __
+ _      ______ _/ /______/ /_  ____/ /___  ____ _
+| | /| / / __ `/ __/ ___/ __ \/ __  / __ \/ __ `/
+| |/ |/ / /_/ / /_/ /__/ / / / /_/ / /_/ / /_/ /
+|__/|__/\__,_/\__/\___/_/ /_/\__,_/\____/\__, /
+                                        /____/
+```
 
-Claude Code plugin for [watchdog-cli](https://github.com/heurema/watchdog-cli) — manifest-to-feed generator for [herald](https://github.com/heurema/herald).
+**Manifest-to-feed generator for dependency monitoring.**
 
-Scans project manifests (Cargo.toml, pyproject.toml, plugin.json) and generates herald-compatible YAML source files for dependency release monitoring.
+[![Claude Code Plugin](https://img.shields.io/badge/Claude%20Code-Plugin-5b21b6?style=flat-square)]()
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+> Scans project manifests and generates [herald](https://github.com/heurema/herald)-compatible YAML source files for dependency release monitoring.
+
+---
 
 ## Architecture
 
